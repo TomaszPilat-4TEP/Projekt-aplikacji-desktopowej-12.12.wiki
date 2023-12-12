@@ -1,1 +1,3 @@
-Welcome to the Projekt-aplikacji-desktopowej-12.12 wiki!
+aplikacji desktopowej
+Kalkulator VAT:
+Narzędzie do obliczania wartości podatku VAT na podstawie podanej kwoty i procentu VAT.
