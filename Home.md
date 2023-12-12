@@ -4,7 +4,6 @@ Kalkulator VAT która umożliwia użytkownikowi szybkie obliczenia wartości pod
 Funkcje:
 Wprowadzanie Kwoty: Użytkownik wprowadza kwotę dla której chce obliczyć VAT.
 Procent VAT: Użytkownik wybiera stawkę procentową VAT (np. 33%, 11%, 10%).
-Historia Obliczeń: Użytkownik może zobaczyć historie swoich obliczeń.
 Przykład Użycia:
 Użytkownik wprowadza kwotę 100 zł.
 Wybiera stawkę VAT na poziomie 23%.
